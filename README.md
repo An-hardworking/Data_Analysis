@@ -1,4 +1,4 @@
-# Maven Fuzzy Factory: where sales leak, and how to grow them
+# Teddy World: where sales leak, and how to grow them
 
 A sales performance review of an online teddy bear shop, from raw data to a recommendation deck.
 Three years of e-commerce data (19 Mar 2012 – 19 Mar 2015) are cleaned and analysed in a Python notebook. The results are exported to Excel, charted there, and presented in a 42-slide PowerPoint deck with five suggestions.
@@ -9,7 +9,7 @@ Three years of e-commerce data (19 Mar 2012 – 19 Mar 2015) are cleaned and ana
 
 ## The business question
 
-Maven Fuzzy Factory sells four teddy bears through its own website, and most visitors arrive through paid search ads. Sales grew every year, so the question is not *whether* the shop works but:
+Teddy World sells four teddy bears through its own website, and most visitors arrive through paid search ads. Sales grew every year, so the question is not *whether* the shop works but:
 
 - **Where does the shop lose sales?** On which pages, devices and channels do visitors drop out?
 - **Who comes back?** Do customers buy a second time?
@@ -51,7 +51,7 @@ Maven Fuzzy Factory sells four teddy bears through its own website, and most vis
 
 ## The data
 
-Six tables, all money in USD. This is the Maven Fuzzy Factory training dataset, so the search engines (`gsearch`, `bsearch`) and the social network (`socialbook`) have made-up names.
+Six tables, all money in USD. This is the Teddy World training dataset, so the search engines (`gsearch`, `bsearch`) and the social network (`socialbook`) have made-up names.
 
 | Table | Rows | One row per |
 |---|---|---|
