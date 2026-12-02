@@ -1,3 +1,5 @@
+> 🚧 **Status: work in progress.** This project is in its final review and not yet 100% complete; some slides, numbers and wording may still change.
+
 # Teddy World: where sales leak, and how to grow them
 
 A sales performance review of an online teddy bear shop, from raw data to a recommendation deck.
